@@ -11,5 +11,3 @@ Welcome to the CSBE-Library-Management-System wiki!
 
 4. JPA
 - The Java Persistence API (JPA) is one possible approach to ORM. Via JPA the developer can map, store, update and retrieve data from relational databases to Java objects and vice versa. JPA can be used in Java-EE applications. JPA permits the developer to work directly with objects rather than with SQL statements. The JPA implementation is typically called persistence provider.
-
-5. 
